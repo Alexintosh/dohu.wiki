@@ -5,7 +5,7 @@
 ![](http://i.imgur.com/SDjzAB8.png)
 
 **2) Open your Info.plist in xcode (Right click --> Open As --> Source Code )**
-**3) Add inside after the tag <dict>**
+**3) Add right after the tag `<dict>`**
 
 ```
 <key>UIAppFonts</key>
